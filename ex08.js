@@ -1,0 +1,10 @@
+const prompt = require('prompt-sync')();
+let comprimento = Number(prompt("Digite o comprimento da caixa: "));
+let largura = Number(prompt("Digite a largura da caixa: "));
+let altura = Number(prompt("Digite a altura da caixa: "));
+let volume = comprimento * largura * altura;
+console.log("\n--- Dimensões da Caixa ---");
+console.log(`Comprimento: ${comprimento}`);
+console.log(`Largura: ${largura}`);
+console.log(`Altura: ${altura}`);
+console.log(`O volume total da caixa é: ${volume.toFixed(2)} unidades cúbicas`);

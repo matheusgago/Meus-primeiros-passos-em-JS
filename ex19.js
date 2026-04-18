@@ -1,0 +1,14 @@
+const prompt = require('prompt-sync')();
+let num1 = Number(prompt("Digite o primeiro número: "));
+let num2 = Number(prompt("Digite o segundo número: "));
+let adicao = num1 + num2;
+let subtracao = num1 - num2;
+let multiplicacao = num1 * num2;
+let divisao = num1 / num2;
+console.log("\n--- Resultados ---");
+console.log(`Adição (${num1} + ${num2}): ${adicao}`);
+console.log(`Subtração (${num1} - ${num2}): ${subtracao}`);
+console.log(`Multiplicação (${num1} * ${num2}): ${multiplicacao}`);console.log("\n--- Resultados ---");
+console.log(`Adição (${num1} + ${num2}): ${adicao}`);
+console.log(`Subtração (${num1} - ${num2}): ${subtracao}`);
+console.log(`Multiplicação (${num1} * ${num2}): ${multiplicacao}`);

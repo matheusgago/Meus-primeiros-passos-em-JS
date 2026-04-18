@@ -1,0 +1,14 @@
+const prompt = require('prompt-sync')();
+let n1 = Number(prompt("Digite o primeiro número: "));
+let n2 = Number(prompt("Digite o segundo número: "));
+let n3 = Number(prompt("Digite o terceiro número: "));
+let soma = n1 + n2 + n3;
+let quadradoDaSoma = soma ** 2;
+console.log("\n--- Resultados ---");
+console.log(`Adição (${num1} + ${num2}): ${adicao}`);
+console.log(`Subtração (${num1} - ${num2}): ${subtracao}`);
+console.log(`Multiplicação (${num1} * ${num2}): ${multiplicacao}`);
+console.log("\n--- Resultados ---");
+console.log(`Adição (${num1} + ${num2}): ${adicao}`);
+console.log(`Subtração (${num1} - ${num2}): ${subtracao}`);
+console.log(`Multiplicação (${num1} * ${num2}): ${multiplicacao}`);
